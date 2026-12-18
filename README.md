@@ -4,6 +4,8 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Unsupervised%20Learning-186B79)
 
+**Status: Undergraduate thesis — in progress.**
+
 An exploratory seismic signal analysis project investigating how earthquake waveforms can be characterized and grouped using time-domain, frequency-domain and distance-based representations.
 
 [Open the research notebook](earthquake.analysis.fixed.ipynb)
